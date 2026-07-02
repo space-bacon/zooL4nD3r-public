@@ -1,6 +1,6 @@
 torch==2.4.0
 transformers==4.46.3
-gradio==4.44.1
+gradio==6.15.0
 spaces==0.30.4
 huggingface_hub>=0.25.0
 safetensors>=0.4.5
